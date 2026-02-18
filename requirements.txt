@@ -1,0 +1,42 @@
+# streamlit
+# langchain
+# langchain-community
+# langchain-huggingface
+# langchain-text-splitters
+# huggingface_hub
+# PyMuPDF
+# pdfplumber
+# python-docx
+# pandas
+# numpy
+# torch
+# faiss-cpu
+# unstructured
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community
+langchain-huggingface
+langchain-groq
+langserve[all]          # مهم جدًا
+gradio>=5.0
+faiss-cpu               # أو chromadb
+pypdf
+python-docx
+unstructured[docx]
+sentence-transformers
